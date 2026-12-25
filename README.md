@@ -19,7 +19,7 @@
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/b33d2b03-bc36-4414-9c44-4f315991df3f" />
 
-<img width="300" height="300" alt="image" src=" https://share.google/Rzfn3W2GgWcMorNxF" />
+<img width="300" height="300" alt="image" src="https://cdn-icons-png.flaticon.com/512/7364/7364323.png "/>
 
 #### 📊 Linguagens mais usadas:
 
