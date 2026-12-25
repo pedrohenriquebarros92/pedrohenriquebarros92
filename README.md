@@ -19,6 +19,8 @@
 
 <img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/b33d2b03-bc36-4414-9c44-4f315991df3f" />
 
+https://www.google.com/search?q=Intelig%C3%AAncia+artificial+s%C3%ADmbolo+&client=ms-android-motorola-rvo3&hs=hsuB&sca_esv=389e728931cdbf62&udm=2&biw=432&bih=812&sxsrf=AKL5yDillDokmEyXq5yaHbpdIBw6glEXdA%3A1798234233418&ei=eeAua-CHGY6M5OUP9PLPeA&oq=Intelig%C3%AAncia+artificial+s%C3%ADmbolo+&gs_lp=EhJtb2JpbGUtZ3dzLXdpei1pbWciIkludGVsaWfDqm5jaWEgYXJ0aWZpY2lhbCBzw61tYm9sbyAyBxAjGMkCGCcyBBAAGB4yBhAAGAgYHjIIEAAYgAQYogRI4i1Q4BxYrCVwAHgAkAEAmAGzAqABrRCqAQcwLjYuMy4xuAEDyAEA-AEBmAIBoALIApgDAIgGAZIHAzMtMaAH9RiyBwMzLTG4B8gCwgcDNi0xyAdygAgB&sclient=mobile-gws-wiz-img#sv=CAMSZBoyKhBlLU0zZ044elhteW96QTRNMg5NM2dOOHpYbXlvekE0TToOX0pFMV9oaTR1RDVvNk0gBCokCg5CUGRXMUJER2xkbldQTRIQZS1NM2dOOHpYbXlvekE0TRgAMAFKBAgBEAIYByC-jL-MA0oIEAIYASACKAE
+
 #### 📊 Linguagens mais usadas:
 
 ![Linguagens por Repositório](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pedrohenriquebarros92&theme=dracula)
