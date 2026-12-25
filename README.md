@@ -12,8 +12,8 @@
 #### Eterno aprendiz de: :computer::memo:
 
 
-!!![image](https://github.com/user-attachments/assets/707e9067-2154-4d69-a54a-48201c0bf41f) 
-!!![image](https://github.com/user-attachments/assets/8f2dc527-40fb-443b-91f3-17ad6e12fe3d)
+![image](https://github.com/user-attachments/assets/707e9067-2154-4d69-a54a-48201c0bf41f) 
+![image](https://github.com/user-attachments/assets/8f2dc527-40fb-443b-91f3-17ad6e12fe3d)
 
 ### Gosta de: 🥰🤓
 
