@@ -18,7 +18,7 @@
 
 ![image](https://github.com/user-attachments/assets/707e9067-2154-4d69-a54a-48201c0bf41f) 
 ![image](https://github.com/user-attachments/assets/8f2dc527-40fb-443b-91f3-17ad6e12fe3d)
-![image]https://cdn-icons-png.flaticon.com/256/17266/17266017.png
+<img width="200" height="200" alt="image" src="https://cdn-icons-png.flaticon.com/256/17266/17266017.png"
 #### 📊 Linguagens mais usadas:
 
 ![Linguagens por Repositório](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pedrohenriquebarros92&theme=dracula)
