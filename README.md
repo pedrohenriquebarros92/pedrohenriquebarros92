@@ -8,18 +8,16 @@
 
 ![image](https://github.com/user-attachments/assets/9e8e2806-0905-4634-9485-beb44f2181ef)
 
-
-#### Eterno aprendiz de: :computer::memo:
-
-
-![image](https://github.com/user-attachments/assets/707e9067-2154-4d69-a54a-48201c0bf41f) 
-![image](https://github.com/user-attachments/assets/8f2dc527-40fb-443b-91f3-17ad6e12fe3d)
-
 ### Gosta de: 🥰🤓
 
 <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/b33d2b03-bc36-4414-9c44-4f315991df3f" />
 
 <img width="200" height="200" alt="image" src="https://cdn-icons-png.flaticon.com/512/7364/7364323.png"/>
+
+#### Eterno aprendiz de: :computer::memo:
+
+![image](https://github.com/user-attachments/assets/707e9067-2154-4d69-a54a-48201c0bf41f) 
+![image](https://github.com/user-attachments/assets/8f2dc527-40fb-443b-91f3-17ad6e12fe3d)
 
 #### 📊 Linguagens mais usadas:
 
